@@ -3715,3 +3715,4 @@ lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
 media.net, 8CAXEGFDP, RESELLER
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
 media.net, 8CUUQ286L, RESELLER
+google.com, pub-3817728014874790, DIRECT, f08c47fec0942fa0
