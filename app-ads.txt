@@ -3719,3 +3719,10 @@ google.com, pub-3817728014874790, DIRECT, f08c47fec0942fa0
 vungle.com, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
 liftoff.ai, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
 pangleglobal.com, 5049116, DIRECT
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+sharethrough.com, 5828, RESELLER, d53b998a7bd4ecd2
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+start.io, 131192070, RESELLER
+undertone.com, 4325, RESELLER
+unity.com, 172439120, DIRECT, 96cabb5fbdde37a7
