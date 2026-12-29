@@ -3716,3 +3716,6 @@ media.net, 8CAXEGFDP, RESELLER
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
 media.net, 8CUUQ286L, RESELLER
 google.com, pub-3817728014874790, DIRECT, f08c47fec0942fa0
+vungle.com, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
+pangleglobal.com, 5049116, DIRECT
